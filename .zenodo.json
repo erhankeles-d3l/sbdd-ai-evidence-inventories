@@ -1,0 +1,11 @@
+{
+  "title": "Evidence inventories and figure scripts for \"From Static Folds to Validated Ensembles: Artificial Intelligence in Structure-Based Drug Discovery\"",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Keles, Erhan", "affiliation": "Bogazici University, Istanbul, Turkiye", "orcid": "0000-0003-1201-9158"}
+  ],
+  "description": "<p>Supporting data and code for a critical narrative review of artificial intelligence in structure-based drug discovery (submitted to the European Journal of Medicinal Chemistry).</p><p>The inventories (inventories/Table_S1.tsv to Table_S5.tsv) list 44 method families, from conformational sampling and pocket detection to docking, affinity prediction and generative design. Each row records the input, the object delivered, the key physical assumption, the highest validation level reported among the cited publications (C0, public benchmark, to C5, human outcome; levels defined in Table 2 of the review) and the DOI identities needed to check each cited publication. The levels are author assessments and have not been independently re-coded, and they describe the strongest evidence cited in each row, not the proportion of successful studies or the validity of a method. A publication can appear in several rows, so row counts must not be added into a unique-study total.</p><p>The information in the inventories was extracted from the cited publications with a large language model (Claude, Anthropic; model version not recorded) and graded by the author.</p><p>The scripts (scripts/) regenerate Figures 1, 2 and 4 and the graphical abstract of the review. Figures 3 and 5 have no generating script. The AlphaFold DB model used in Figure 5 panel (a), AF-O00329-F1-model_v6, is a public file from https://alphafold.ebi.ac.uk and is included for convenience.</p>",
+  "keywords": ["structure-based drug discovery", "AlphaFold", "conformational ensembles", "molecular docking", "generative molecular design", "evidence levels"],
+  "license": "cc-by-4.0",
+  "version": "1.0"
+}
