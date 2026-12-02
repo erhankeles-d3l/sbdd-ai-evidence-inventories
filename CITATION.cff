@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these inventories or scripts, please cite them as below."
+title: "Evidence inventories and figure scripts for 'From Static Folds to Validated Ensembles: Artificial Intelligence in Structure-Based Drug Discovery'"
+type: dataset
+version: "1.0"
+authors:
+  - family-names: Keles
+    given-names: Erhan
+    orcid: "https://orcid.org/0000-0003-1201-9158"
+    affiliation: "Bogazici University, Istanbul, Turkiye"
+license: CC-BY-4.0
+keywords:
+  - structure-based drug discovery
+  - AlphaFold
+  - conformational ensembles
+  - molecular docking
+  - generative molecular design
+  - evidence levels
